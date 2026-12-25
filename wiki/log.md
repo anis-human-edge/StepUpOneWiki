@@ -7,6 +7,13 @@ sources: []
 
 # Wiki Log
 
+## [2026-12-25] ingest | Google Drive farm — Daily Learning 2026-11-18 08:01 GMT recording
+
+- Source: raw/gdrive/2026-11-18-stepup-one-daily-learning-0801-gmt-recording-1SoIShnSP-tT.md (plus matching Gemini notes)
+- Created: wiki/clients-partnerships/win-new/outbound/no-signal-connection-messages.md
+- Updated: wiki/index.md
+- Note: about 100 attendance spreadsheets (2026-11-27 to 2026-12-24) were skipped by the farmer; many other Nov raw files remain un-ingested backlog.
+
 ## [2026-07-08] ingest | Gmail farm — Jun 30 threads (Metal onboarding rescheduled + Daily Learning notes)
 
 **Sources ingested:**
